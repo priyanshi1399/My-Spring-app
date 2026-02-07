@@ -1,0 +1,17 @@
+[ {
+  "id" : 1,
+  "name" : "Denim",
+  "price" : 1000.0
+}, {
+  "id" : 2,
+  "name" : "Woolen",
+  "price" : 4000.0
+}, {
+  "id" : 3,
+  "name" : "Shrug",
+  "price" : 2000.0
+}, {
+  "id" : 4,
+  "name" : "AllSeasonWear",
+  "price" : 2400.0
+} ]
